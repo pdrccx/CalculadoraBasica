@@ -3,7 +3,7 @@ package itszn.edu.mx.calculadorabasica;
 import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.*;
 
-public class CalculosTest {
+public class TestCalculos {
 
     Calculos instancia = new Calculos();
 
