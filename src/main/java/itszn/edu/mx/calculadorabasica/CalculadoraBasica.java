@@ -12,7 +12,7 @@ public class CalculadoraBasica {
 
     public static void main(String[] args) {
         Calculos c = new Calculos();
-        System.out.println("PRUEBA WEBHOOKS HOLA MUNDO");
+        System.out.println("PRUEBA WEBHOOK PIPELINE U4_7");
         System.out.println("Suma 5 + 3 = " + c.suma(5, 3));
         System.out.println("Resta 6 - 8 = " + c.resta(6, 8));
         System.out.println("Multiplicacion 4 * 3 = " + c.multiplicacion(4, 3));
